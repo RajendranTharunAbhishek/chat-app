@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Simple Chat Application</string>
+
+    <!-- Tab titles -->
+    <string name="title_chats">Chats</string>
+    <string name="title_contacts">Contacts</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Search Placeholders -->
+    <string name="search_chats_placeholder">Search chats...</string>
+    <string name="search_contacts_placeholder">Search.....</string>
+
+    <!-- Contacts Screen & New Contact Dialog -->
+    <string name="select_from_contacts">Select From Contacts List</string>
+    <string name="recent_contacts">Recent Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="new_contact">New Contact</string>
+    <string name="first_name">First Name......</string>
+    <string name="last_name">Last Name......</string>
+    <string name="contact_name">Contact Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="phone">Phone</string>
+    <string name="save">Save</string>
+
+    <!-- Settings Screen -->
+    <string name="user_name">User Name</string>
+    <string name="user_phone">+94 743699874</string>
+
+    <string name="section_preferences">Preferences</string>
+    <string name="pref_language">Language</string>
+    <string name="pref_auto_rotate">Auto Rotate Screen</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="perm_contact_access">Contact Access</string>
+    <string name="perm_camera_access">Camera Access</string>
+    <string name="status_allowed">Allowed</string>
+    <string name="status_denied">Denied</string>
+
+    <string name="section_about">About</string>
+    <string name="pref_app_version">App Versions</string>
+    <string name="app_version_val">1.0.0</string>
+
+    <!-- Languages -->
+    <string name="lang_english">English</string>
+    <string name="lang_sinhala">Sinhala (සිංහල)</string>
+    <string name="lang_tamil">Tamil (தமிழ்)</string>
+    <string name="lang_code_en">ENG</string>
+    <string name="lang_code_si">SIN</string>
+    <string name="lang_code_ta">TAM</string>
+    <string name="current_lang_code">ENG</string>
+    <string name="select_language">Select Language</string>
+    <string name="changing_language">Changing the language...</string>
+
+    <!-- Chat Detail Screen -->
+    <string name="type_message_placeholder">Type a message...</string>
+    <string name="send">Send</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="cancel">Cancel</string>
+    <string name="add">Add</string>
+
+    <!-- Default Mock Last Messages -->
+    <string name="mock_last_message">last message</string>
+    <string name="mock_time">Time / Date</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="contact_permission_msg">Contact access permission is required to select contacts from device.</string>
+    <string name="camera_permission_msg">Camera permission is required to capture photos.</string>
+
+    <!-- Message Actions -->
+    <string name="message_options">Message Options</string>
+    <string name="view_message">View Message</string>
+    <string name="edit_message">Edit Message</string>
+    <string name="delete_message">Delete Message</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="delete_contact_confirm">Are you sure you want to delete %1$s?</string>
+    <string name="contact_deleted">Contact deleted</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm_msg">Are you sure you want to delete this message?</string>
+    <string name="message_updated">Message updated</string>
+    <string name="message_deleted">Message deleted</string>
+    <string name="enter_message">Enter message...</string>
+    <string name="copy_text">Copy Text</string>
+    <string name="share_message">Share Message</string>
+    <string name="share_messages_title">Share Messages</string>
+    <string name="share_via_email">Share via Email</string>
+    <string name="share_dialog_title">Share Message via</string>
+    <string name="no_app_to_share">No application available to share</string>
+    <string name="you">You</string>
+    <string name="msg_offline_queued">You are offline. Message saved as pending.</string>
+    <string name="msg_connection_restored">You are back online. Pending message(s) sent!</string>
+    <string name="text_copied">Text copied to clipboard</string>
+    <string name="close">Close</string>
+
+    <!-- Message Search -->
+    <string name="search_messages_placeholder">Search messages...</string>
+    <string name="search_mode_first">First Match</string>
+    <string name="search_mode_list">List of Matches</string>
+    <string name="no_matches_found">No matching messages</string>
+    <string name="match_count">%1$d of %2$d</string>
+    <string name="matches_found">%1$d matches</string>
+    <string name="single_match">1 match</string>
+    <string name="selected_count">%1$d Selected</string>
+    <string name="select_all">Select All</string>
+    <string name="delete_selected_title">Delete Messages</string>
+    <string name="delete_selected_confirm">Are you sure you want to delete %1$d selected message(s)?</string>
+    <string name="messages_deleted_count">%1$d messages deleted</string>
+
+    <!-- Platform Upload / Share -->
+    <string name="upload_to_platform">Upload to Platform</string>
+    <string name="upload_dialog_subtitle">Select a mainstream publishing or social platform</string>
+    <string name="platform_reddit">Reddit</string>
+    <string name="platform_reddit_desc">Post message or transcript to Reddit</string>
+    <string name="platform_wordpress">WordPress</string>
+    <string name="platform_wordpress_desc">Publish blog post on WordPress.com</string>
+    <string name="platform_blogger">Blogger.com</string>
+    <string name="platform_blogger_desc">Publish post on Google Blogger</string>
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_facebook_desc">Share update to your Facebook timeline</string>
+    <string name="platform_linkedin">LinkedIn</string>
+    <string name="platform_linkedin_desc">Share post to your LinkedIn network</string>
+    <string name="platform_social_chooser">More Platforms</string>
+    <string name="platform_social_chooser_desc">Use standard Android share sheet</string>
+    <string name="platform_email_desc">Send message transcript with image attachments</string>
+    <string name="content_copied_for_blogger">Transcript copied! Paste into your Blogger post.</string>
+    <string name="content_copied_for_platform">Transcript copied to clipboard!</string>
+    <string name="opening_platform">Opening %1$s…</string>
+</resources>

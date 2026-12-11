@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Simple Chat Application</string>
+
+    <!-- Tab titles -->
+    <string name="title_chats">உரையாடல்கள்</string>
+    <string name="title_contacts">தொடர்புகள்</string>
+    <string name="title_settings">அமைப்புகள்</string>
+
+    <!-- Search Placeholders -->
+    <string name="search_chats_placeholder">உரையாடலைத் தேடுக...</string>
+    <string name="search_contacts_placeholder">தேடுக.....</string>
+
+    <!-- Contacts Screen & New Contact Dialog -->
+    <string name="select_from_contacts">தொடர்புகளில் இருந்து தேர்வு செய்க</string>
+    <string name="recent_contacts">சமீபத்திய தொடர்புகள்</string>
+    <string name="add_contact">தொடர்பைச் சேர்க்கவும்</string>
+    <string name="new_contact">புதிய தொடர்பு</string>
+    <string name="first_name">முதல் பெயர்......</string>
+    <string name="last_name">கடைசி பெயர்......</string>
+    <string name="contact_name">தொடர்பு பெயர்</string>
+    <string name="phone_number">தொலைபேசி எண்</string>
+    <string name="phone">தொலைபேசி</string>
+    <string name="save">சேமிக்க</string>
+
+    <!-- Settings Screen -->
+    <string name="user_name">பயனர் பெயர்</string>
+    <string name="user_phone">+94 743699874</string>
+
+    <string name="section_preferences">விருப்பத்தேர்வுகள்</string>
+    <string name="pref_language">மொழி</string>
+    <string name="pref_auto_rotate">தானியங்கு சுழற்சி</string>
+
+    <string name="section_permissions">அனுமதிகள்</string>
+    <string name="perm_contact_access">தொடர்புகள் அனுமதி</string>
+    <string name="perm_camera_access">கேமரா அனுமதி</string>
+    <string name="status_allowed">அனுமதிக்கப்பட்டது</string>
+    <string name="status_denied">மறுக்கப்பட்டது</string>
+
+    <string name="section_about">பற்றி</string>
+    <string name="pref_app_version">செயலி பதிப்பு</string>
+    <string name="app_version_val">1.0.0</string>
+
+    <!-- Languages -->
+    <string name="lang_english">ஆங்கிலம் (English)</string>
+    <string name="lang_sinhala">சிங்களம் (සිංහල)</string>
+    <string name="lang_tamil">தமிழ்</string>
+    <string name="lang_code_en">ENG</string>
+    <string name="lang_code_si">SIN</string>
+    <string name="lang_code_ta">TAM</string>
+    <string name="current_lang_code">TAM</string>
+    <string name="select_language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="changing_language">மொழியை மாற்றுகிறது...</string>
+
+    <!-- Chat Detail Screen -->
+    <string name="type_message_placeholder">செய்தியைத் தட்டச்சு செய்க...</string>
+    <string name="send">அனுப்பு</string>
+    <string name="camera">கேமரா</string>
+    <string name="gallery">கேலரி</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="add">சேர்</string>
+
+    <!-- Default Mock Last Messages -->
+    <string name="mock_last_message">கடைசி செய்தி</string>
+    <string name="mock_time">நேரம் / தேதி</string>
+    <string name="permission_required">அனுமதி தேவை</string>
+    <string name="contact_permission_msg">தொடர்புகளைத் தேர்ந்தெடுக்க தொடர்பு அனுமதி தேவை.</string>
+    <string name="camera_permission_msg">புகைப்படங்கள் எடுக்க கேமரா அனுமதி தேவை.</string>
+
+    <!-- Message Actions -->
+    <string name="message_options">செய்தி விருப்பங்கள்</string>
+    <string name="view_message">செய்தியைக் காண்க</string>
+    <string name="edit_message">செய்தியைத் திருத்து</string>
+    <string name="delete_message">செய்தியை நீக்கு</string>
+    <string name="delete_contact">தொடர்பை நீக்கு</string>
+    <string name="delete_contact_confirm">%1$s ஐ நிச்சயமாக நீக்க விரும்புகிறீர்களா?</string>
+    <string name="contact_deleted">தொடர்பு நீக்கப்பட்டது</string>
+    <string name="edit">திருத்து</string>
+    <string name="delete">நீக்கு</string>
+    <string name="delete_confirm_msg">இந்தச் செய்தியை நிச்சயமாக நீக்க வேண்டுமா?</string>
+    <string name="message_updated">செய்தி புதுப்பிக்கப்பட்டது</string>
+    <string name="message_deleted">செய்தி நீக்கப்பட்டது</string>
+    <string name="enter_message">செய்தியை உள்ளிடவும்...</string>
+    <string name="copy_text">உரையை நகலெடு</string>
+    <string name="share_message">செய்தியைப் பகிர்க</string>
+    <string name="share_messages_title">செய்திகளைப் பகிர்க</string>
+    <string name="share_via_email">மின்னஞ்சல் மூலம் பகிர்க</string>
+    <string name="share_dialog_title">செய்தியைப் பகிர்க</string>
+    <string name="no_app_to_share">பகிர பயன்பாடு இல்லை</string>
+    <string name="you">நீங்கள்</string>
+    <string name="msg_offline_queued">நீங்கள் ஆஃப்லைனில் உள்ளீர்கள். செய்தி சேமிக்கப்பட்டது.</string>
+    <string name="msg_connection_restored">நீங்கள் மீண்டும் ஆன்லைனில் உள்ளீர்கள். நிலுவையில் உள்ள செய்தி அனுப்பப்பட்டது!</string>
+    <string name="text_copied">உரை நகலெடுக்கப்பட்டது</string>
+    <string name="close">மூடு</string>
+
+    <!-- Message Search -->
+    <string name="search_messages_placeholder">செய்திகளைத் தேடுக...</string>
+    <string name="search_mode_first">முதல் பொருத்தம்</string>
+    <string name="search_mode_list">பொருந்திய செய்திகள் பட்டியல்</string>
+    <string name="no_matches_found">பொருந்திய செய்திகள் எதுவும் கிடைக்கவில்லை</string>
+    <string name="match_count">%2$d இல் %1$d</string>
+    <string name="matches_found">%1$d பொருத்தங்கள்</string>
+    <string name="single_match">1 பொருத்தம்</string>
+    <string name="selected_count">%1$d தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="select_all">அனைத்தையும் தேர்ந்தெடு</string>
+    <string name="delete_selected_title">செய்திகளை நீக்கு</string>
+    <string name="delete_selected_confirm">தேர்ந்தெடுக்கப்பட்ட %1$d செய்திகளை நிச்சயமாக நீக்க வேண்டுமா?</string>
+    <string name="messages_deleted_count">%1$d செய்திகள் நீக்கப்பட்டன</string>
+
+    <!-- Platform Upload / Share -->
+    <string name="upload_to_platform">தளத்தில் பதிவேற்றுக</string>
+    <string name="upload_dialog_subtitle">சமூக ஊடகம் அல்லது வலைப்பதிவு தளத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="platform_reddit">ரெடிட் (Reddit)</string>
+    <string name="platform_reddit_desc">Reddit இல் செய்தியைப் பகிர்க</string>
+    <string name="platform_wordpress">வேர்ட்பிரஸ் (WordPress)</string>
+    <string name="platform_wordpress_desc">WordPress.com இல் பதிவை வெளியிடுக</string>
+    <string name="platform_blogger">பிளாக்கர் (Blogger.com)</string>
+    <string name="platform_blogger_desc">Google Blogger இல் பதிவை வெளியிடுக</string>
+    <string name="platform_facebook">பேஸ்புக் (Facebook)</string>
+    <string name="platform_facebook_desc">Facebook இல் செய்தியைப் பகிர்க</string>
+    <string name="platform_linkedin">லிங்க்ட்இன் (LinkedIn)</string>
+    <string name="platform_linkedin_desc">LinkedIn நெட்வொர்க்கில் செய்தியைப் பகிர்க</string>
+    <string name="platform_social_chooser">மேலும் தளங்கள்</string>
+    <string name="platform_social_chooser_desc">Android நிலையான பகிர்வுத் திரையைப் பயன்படுத்துக</string>
+    <string name="platform_email_desc">படங்களுடன் மின்னஞ்சல் மூலம் அனுப்புக</string>
+    <string name="content_copied_for_blogger">உரை நகலெடுக்கப்பட்டது! Blogger இல் ஒட்டவும்.</string>
+    <string name="content_copied_for_platform">உரை நகலெடுக்கப்பட்டது!</string>
+    <string name="opening_platform">%1$s திறக்கப்படுகிறது…</string>
+</resources>

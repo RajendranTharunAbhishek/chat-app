@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@drawable/bg_changing_lang_pill"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="22dp"
+    android:paddingVertical="14dp">
+
+    <!-- Localized Status Text -->
+    <TextView
+        android:id="@+id/tvChangingLangPopupText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        tools:text="Changing the language..." />
+
+    <!-- Circular Progress Indicator -->
+    <ProgressBar
+        android:id="@+id/pbChangingLang"
+        style="?android:attr/progressBarStyleSmall"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="14dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#FFFFFF" />
+
+</LinearLayout>

@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Top Curved Arrow Body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M 8.5,7.5 C 10,4.2 14.5,4.2 16.5,6.8" />
+
+    <!-- Arrowhead -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M 17.5,8.5 L 13.5,7.2 L 16.2,3.8 Z" />
+
+    <!-- Phone Body Outer Frame (Landscape) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M 5,10.5 H 19 C 20.1,10.5 21,11.4 21,12.5 V 18.5 C 21,19.6 20.1,20.5 19,20.5 H 5 C 3.9,20.5 3,19.6 3,18.5 V 12.5 C 3,11.4 3.9,10.5 5,10.5 Z" />
+
+    <!-- Left Notch / Ear Speaker on Landscape Phone -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M 3,13.5 C 4.2,13.5 5,14.3 5,15.5 C 5,16.7 4.2,17.5 3,17.5 Z" />
+
+</vector>

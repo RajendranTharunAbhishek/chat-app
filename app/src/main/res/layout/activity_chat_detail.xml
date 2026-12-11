@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_page_gradient">
+
+    <!-- Top Banner Header (Gradient Red Banner with Rounded Bottom Corners) -->
+    <LinearLayout
+        android:id="@+id/chatBannerHeader"
+        android:layout_width="match_parent"
+        android:layout_height="195dp"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/bg_chat_header"
+        android:elevation="6dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="16dp">
+
+        <!-- Top Navigation Row: Back Button -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="6dp"
+                android:src="@drawable/ic_double_chevron_left"
+                app:tint="#FFFFFF" />
+
+        </RelativeLayout>
+
+        <!-- User Profile Center Row (75dp x 75dp Avatar + Clear Sans-Serif Name + Clear Status) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- 75dp x 75dp Circular ShapeableImageView Avatar -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivHeaderAvatar"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_user_avatar"
+                app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize50Percent"
+                app:strokeColor="#FFFFFF"
+                app:strokeWidth="2.5dp" />
+
+            <!-- Name and Last Seen (Clear high-contrast text) -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvHeaderName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:fontFamily="sans-serif"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    tools:text="User 01" />
+
+                <TextView
+                    android:id="@+id/tvHeaderStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif"
+                    android:includeFontPadding="false"
+                    android:text="Last seen today at 8:35 pm"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:alpha="0.95" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Chat Messages List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvChatMessages"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/layoutBottomContainer"
+        android:layout_below="@id/chatBannerHeader"
+        android:clipToPadding="false"
+        android:paddingVertical="12dp"
+        tools:listitem="@layout/item_message_sent" />
+
+    <!-- Bottom Container Area -->
+    <FrameLayout
+        android:id="@+id/layoutBottomContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <!-- Bottom Input Container Area -->
+        <LinearLayout
+            android:id="@+id/layoutInputArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Modern Attachment Preview Bar (Rounded thumbnail + Red X close badge + Karma typography) -->
+            <RelativeLayout
+                android:id="@+id/layoutImagePreview"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_chat_input_pill"
+                android:elevation="6dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <!-- Rounded Thumbnail with Crimson Outline -->
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/ivAttachedPreview"
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize14dp"
+                    app:strokeColor="#FF3B47"
+                    app:strokeWidth="1.5dp"
+                    tools:src="@drawable/ic_gallery" />
+
+                <!-- Circular Red Close Badge with White 'X' -->
+                <ImageView
+                    android:id="@+id/btnRemoveAttachment"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_alignTop="@id/ivAttachedPreview"
+                    android:layout_toEndOf="@id/ivAttachedPreview"
+                    android:layout_marginStart="-10dp"
+                    android:layout_marginTop="-4dp"
+                    android:background="@drawable/bg_close_red_badge"
+                    android:elevation="4dp"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_close"
+                    app:tint="#FFFFFF" />
+
+                <!-- Attachment Label Text with Karma Font -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:layout_toEndOf="@id/ivAttachedPreview"
+                    android:fontFamily="sans-serif"
+                    android:includeFontPadding="false"
+                    android:text="Image attached to message"
+                    android:textColor="#111111"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <!-- Floating White Pill Input Bar matching Prototype -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_chat_input_pill"
+                android:elevation="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="14dp">
+
+                <!-- Camera Button -->
+                <ImageView
+                    android:id="@+id/btnCamera"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="2dp"
+                    android:src="@drawable/ic_camera_spark"
+                    app:tint="#111111" />
+
+                <!-- Gallery Button -->
+                <ImageView
+                    android:id="@+id/btnGallery"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="10dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="2dp"
+                    android:src="@drawable/ic_gallery_add"
+                    app:tint="#111111" />
+
+                <!-- Text Input Field -->
+                <EditText
+                    android:id="@+id/etChatMessage"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="@string/type_message_placeholder"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:maxLines="3"
+                    android:textColor="#111111"
+                    android:textColorHint="#555555"
+                    android:textSize="15sp" />
+
+                <!-- Red Circular Send Button -->
+                <FrameLayout
+                    android:id="@+id/btnSendMessage"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_send_circle"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_paper_plane"
+                        app:tint="#111111" />
+                    </FrameLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Bottom Selection Action Bar (Floating pill replacing input bar during selection) -->
+        <LinearLayout
+            android:id="@+id/layoutSelectionBar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_chat_input_pill"
+            android:elevation="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <!-- Close / Cancel Selection Button -->
+            <ImageView
+                android:id="@+id/btnCloseSelection"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/close"
+                android:padding="6dp"
+                android:src="@drawable/ic_close"
+                app:tint="#111111" />
+
+            <!-- Selected Items Count -->
+            <TextView
+                android:id="@+id/tvSelectedCount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif"
+                android:textColor="#111111"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                tools:text="4 Selected" />
+
+            <!-- Share Selected Button (visible when messages are selected) -->
+            <ImageView
+                android:id="@+id/btnShareSelected"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_title_pill"
+                android:elevation="2dp"
+                android:contentDescription="@string/share_message"
+                android:padding="8dp"
+                android:src="@drawable/ic_share"
+                android:visibility="gone"
+                app:tint="#111111" />
+
+            <!-- Select All Button -->
+            <ImageView
+                android:id="@+id/btnSelectAll"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="8dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/select_all"
+                android:padding="7dp"
+                android:src="@drawable/ic_select_all"
+                app:tint="#111111" />
+
+            <!-- Delete Selected Button -->
+            <LinearLayout
+                android:id="@+id/btnDeleteSelected"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_btn_delete_rounded_square"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:paddingHorizontal="14dp">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_delete"
+                    app:tint="#FFFFFF" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/delete"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </FrameLayout>
+
+</RelativeLayout>

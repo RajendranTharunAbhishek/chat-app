@@ -1,0 +1,44 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SimpleChatApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">#FADEDF</item>
+        <item name="android:windowActivityTransitions">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="Theme.SimpleChatApplication" parent="Base.Theme.SimpleChatApplication" />
+
+    <!-- 50% Circular Corner Shape -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- 14dp Rounded Corner Shape for Image Previews -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize14dp" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <!-- 16dp Rounded Corner Shape for Message Images -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize16dp" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- 500ms Slide Up Dialog Animation -->
+    <style name="DialogAnimationSlideUp">
+        <item name="android:windowEnterAnimation">@anim/slide_in_bottom_500ms</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_bottom_500ms</item>
+    </style>
+
+    <!-- No Dim Dialog Theme for Progress Popup Banner -->
+    <style name="NoDimDialog" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:backgroundDimAmount">0</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

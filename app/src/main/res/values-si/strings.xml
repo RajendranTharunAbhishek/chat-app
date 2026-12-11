@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Simple Chat Application</string>
+
+    <!-- Tab titles -->
+    <string name="title_chats">සංවාද</string>
+    <string name="title_contacts">සම්බන්ධතා</string>
+    <string name="title_settings">සැකසීම්</string>
+
+    <!-- Search Placeholders -->
+    <string name="search_chats_placeholder">සංවාද සොයන්න...</string>
+    <string name="search_contacts_placeholder">සොයන්න.....</string>
+
+    <!-- Contacts Screen & New Contact Dialog -->
+    <string name="select_from_contacts">සම්බන්ධතා ලැයිස්තුවෙන් තෝරන්න</string>
+    <string name="recent_contacts">මෑත සම්බන්ධතා</string>
+    <string name="add_contact">සම්බන්ධතාවයක් එක් කරන්න</string>
+    <string name="new_contact">නවතම සම්බන්ධතාවය</string>
+    <string name="first_name">මුල් නම......</string>
+    <string name="last_name">වාසගම......</string>
+    <string name="contact_name">සම්බන්ධතා නම</string>
+    <string name="phone_number">දුරකථන අංකය</string>
+    <string name="phone">දුරකථනය</string>
+    <string name="save">සුරකින්න</string>
+
+    <!-- Settings Screen -->
+    <string name="user_name">පරිශීලක නාමය</string>
+    <string name="user_phone">+94 743699874</string>
+
+    <string name="section_preferences">විරෝධතා සහ රුචිකත්ව</string>
+    <string name="pref_language">භාෂාව</string>
+    <string name="pref_auto_rotate">ස්වයංක්‍රීය භ්‍රමණය</string>
+
+    <string name="section_permissions">අවසර</string>
+    <string name="perm_contact_access">සම්බන්ධතා ප්‍රවේශය</string>
+    <string name="perm_camera_access">කැමරා ප්‍රවේශය</string>
+    <string name="status_allowed">අවසර ඇත</string>
+    <string name="status_denied">අවසර නැත</string>
+
+    <string name="section_about">පිළිබඳව</string>
+    <string name="pref_app_version">යෙදුම් සංස්කරණය</string>
+    <string name="app_version_val">1.0.0</string>
+
+    <!-- Languages -->
+    <string name="lang_english">ඉංග්‍රීසි (English)</string>
+    <string name="lang_sinhala">සිංහල</string>
+    <string name="lang_tamil">දෙමළ (தமிழ்)</string>
+    <string name="lang_code_en">ENG</string>
+    <string name="lang_code_si">SIN</string>
+    <string name="lang_code_ta">TAM</string>
+    <string name="current_lang_code">SIN</string>
+    <string name="select_language">භාෂාව තෝරන්න</string>
+    <string name="changing_language">භාෂාව වෙනස් වෙමින් පවතී...</string>
+
+    <!-- Chat Detail Screen -->
+    <string name="type_message_placeholder">පණිවිඩයක් ටයිප් කරන්න...</string>
+    <string name="send">යවන්න</string>
+    <string name="camera">කැමරාව</string>
+    <string name="gallery">ගැලරිය</string>
+    <string name="cancel">අවලංගු කරන්න</string>
+    <string name="add">එක් කරන්න</string>
+
+    <!-- Default Mock Last Messages -->
+    <string name="mock_last_message">අවසාන පණිවිඩය</string>
+    <string name="mock_time">වේලාව / දිනය</string>
+    <string name="permission_required">අවසර අවශ්‍යයි</string>
+    <string name="contact_permission_msg">දුරකථනයෙන් සම්බන්ධතා තේරීමට සම්බන්ධතා අවසරය අවශ්‍යයි.</string>
+    <string name="camera_permission_msg">ඡායාරූප ගැනීමට කැමරා අවසරය අවශ්‍යයි.</string>
+
+    <!-- Message Actions -->
+    <string name="message_options">පණිවිඩ විකල්ප</string>
+    <string name="view_message">පණිවිඩය බලන්න</string>
+    <string name="edit_message">පණිවිඩය සංස්කරණය කරන්න</string>
+    <string name="delete_message">පණිවිඩය මකන්න</string>
+    <string name="delete_contact">සම්බන්ධතාවය මකන්න</string>
+    <string name="delete_contact_confirm">ඔබට %1$s මැකීමට අවශ්‍ය බව සහතිකද?</string>
+    <string name="contact_deleted">සම්බන්ධතාවය මකා දමන ලදී</string>
+    <string name="edit">සංස්කරණය</string>
+    <string name="delete">මකන්න</string>
+    <string name="delete_confirm_msg">ඔබට මෙම පණිවිඩය මැකීමට අවශ්‍ය බව සහතිකද?</string>
+    <string name="message_updated">පණිවිඩය යාවත්කාලීන කරන ලදී</string>
+    <string name="message_deleted">පණිවිඩය මකා දමන ලදී</string>
+    <string name="enter_message">පණිවිඩය ඇතුළත් කරන්න...</string>
+    <string name="copy_text">පෙළ පිටපත් කරන්න</string>
+    <string name="share_message">පණිවිඩය බෙදාගන්න</string>
+    <string name="share_messages_title">පණිවිඩ බෙදාගන්න</string>
+    <string name="share_via_email">විද්‍යුත් තැපෑලෙන් බෙදාගන්න</string>
+    <string name="share_dialog_title">පණිවිඩය බෙදාගන්න</string>
+    <string name="no_app_to_share">බෙදා ගැනීමට යෙදුමක් නොමැත</string>
+    <string name="you">ඔබ</string>
+    <string name="msg_offline_queued">ඔබ නොබැඳිව සිටී. පණිවිඩය සුරකින ලදී.</string>
+    <string name="msg_connection_restored">ඔබ නැවත සබැඳි විය. පොරොත්තු පණිවිඩ යවන ලදී!</string>
+    <string name="text_copied">පෙළ ක්ලිප්බෝඩ් එකට පිටපත් කරන ලදී</string>
+    <string name="close">වසන්න</string>
+
+    <!-- Message Search -->
+    <string name="search_messages_placeholder">පණිවිඩ සොයන්න...</string>
+    <string name="search_mode_first">පළමු ගැළපීම</string>
+    <string name="search_mode_list">ගැළපෙන පණිවිඩ ලැයිස්තුව</string>
+    <string name="no_matches_found">ගැළපෙන පණිවිඩ හමු නොවීය</string>
+    <string name="match_count">%2$d න් %1$d</string>
+    <string name="matches_found">ගැළපීම් %1$d ක්</string>
+    <string name="single_match">ගැළපීම් 1ක්</string>
+    <string name="selected_count">%1$dක් තෝරාගෙන ඇත</string>
+    <string name="select_all">සියල්ල තෝරන්න</string>
+    <string name="delete_selected_title">පණිවිඩ මකන්න</string>
+    <string name="delete_selected_confirm">තෝරාගත් පණිවිඩ %1$d මකා දැමීමට ඔබට අවශ්‍ය බව සහතිකද?</string>
+    <string name="messages_deleted_count">පණිවිඩ %1$dක් මකා දමන ලදී</string>
+
+    <!-- Platform Upload / Share -->
+    <string name="upload_to_platform">වේදිකාවකට එක් කරන්න</string>
+    <string name="upload_dialog_subtitle">ප්‍රසිද්ධ සමාජ මාධ්‍ය හෝ බ්ලොග් වේදිකාවක් තෝරන්න</string>
+    <string name="platform_reddit">රෙඩිට් (Reddit)</string>
+    <string name="platform_reddit_desc">Reddit වෙත පණිවිඩය පළ කරන්න</string>
+    <string name="platform_wordpress">වර්ඩ්ප්‍රෙස් (WordPress)</string>
+    <string name="platform_wordpress_desc">WordPress.com හි ලිපියක් පළ කරන්න</string>
+    <string name="platform_blogger">බ්ලොගර් (Blogger.com)</string>
+    <string name="platform_blogger_desc">Google Blogger හි ලිපියක් පළ කරන්න</string>
+    <string name="platform_facebook">ෆේස්බුක් (Facebook)</string>
+    <string name="platform_facebook_desc">Facebook හි පණිවිඩය බෙදාගන්න</string>
+    <string name="platform_linkedin">ලින්ක්ඩ්ඉන් (LinkedIn)</string>
+    <string name="platform_linkedin_desc">LinkedIn හි පණිවිඩය බෙදාගන්න</string>
+    <string name="platform_social_chooser">තවත් වේදිකා</string>
+    <string name="platform_social_chooser_desc">Android සම්මත බෙදාගැනීමේ තිරය භාවිත කරන්න</string>
+    <string name="platform_email_desc">පින්තූර සමඟ විද්‍යුත් තැපෑලෙන් යවන්න</string>
+    <string name="content_copied_for_blogger">පෙළ පිටපත් කරන ලදී! Blogger හි අලවන්න.</string>
+    <string name="content_copied_for_platform">පෙළ ක්ලිප්බෝඩ් එකට පිටපත් කරන ලදී!</string>
+    <string name="opening_platform">%1$s විවෘත වේ…</string>
+</resources>

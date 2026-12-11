@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="340dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_new_contact"
+    android:clipToOutline="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <!-- Title Pill: View Message -->
+    <TextView
+        android:id="@+id/tvViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="42dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_title_pill"
+        android:elevation="4dp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:paddingHorizontal="24dp"
+        android:text="@string/view_message"
+        android:textColor="#111111"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Image Preview (if present) -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivViewLargeImage"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginBottom="12dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:visibility="gone"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize16dp"
+        app:strokeColor="#FF3B47"
+        app:strokeWidth="1.5dp" />
+
+    <!-- Scrollable Message Text (if present) -->
+    <ScrollView
+        android:id="@+id/scrollTextMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="160dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvViewMessageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_title_pill"
+            android:elevation="2dp"
+            android:fontFamily="sans-serif"
+            android:lineSpacingExtra="3dp"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="12dp"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textIsSelectable="true" />
+    </ScrollView>
+
+    <!-- Timestamp Row -->
+    <TextView
+        android:id="@+id/tvViewTimestamp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginBottom="16dp"
+        android:fontFamily="sans-serif"
+        android:textColor="#555555"
+        android:textSize="14sp" />
+
+    <!-- Action Buttons: Copy Text & Cancel -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end|center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnCopyText"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:layout_marginEnd="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/copy_text"
+            android:textAllCaps="false"
+            android:textColor="#111111"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnCloseView"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:minWidth="90dp"
+            android:background="@drawable/bg_save_button"
+            android:elevation="4dp"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="18dp"
+            android:text="@string/cancel"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+    </LinearLayout>
+
+</LinearLayout>
