@@ -61,7 +61,7 @@ This project helped me gain practical experience in Android application developm
 ### 1. Chat Screen
 Displays the main chat interface, where users can view their conversations.
 
-![Chat Screen](screenshots/1. Chat-Screen.png)
+![Chat Screen](screenshots/1.Chat-Screen.png)
 
 ### 2. Individual Chat Screen
 Shows the individual conversation interface for communicating with a selected contact.
