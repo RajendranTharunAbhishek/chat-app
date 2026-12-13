@@ -59,16 +59,34 @@ This project helped me gain practical experience in Android application developm
 ## 📸 Screenshots
 
 ### 1. Chat Screen
-![Chat Screen](YOUR_IMAGE_URL_HERE)
+Displays the main chat interface, where users can view their conversations.
 
-### 2. Media Attachment
-![Media Attachment](YOUR_IMAGE_URL_HERE)
+![Chat Screen](screenshots/chat-screen.png)
 
-### 3. Camera and Gallery
-![Camera and Gallery](YOUR_IMAGE_URL_HERE)
+### 2. Individual Chat Screen
+Shows the individual conversation interface for communicating with a selected contact.
 
-### 4. Language Selection
-![Language Selection](YOUR_IMAGE_URL_HERE)
+![Individual Chat Screen](screenshots/individual-chat-screen.png)
+
+### 3. Add Contact Screen
+Allows users to add new contacts to the application.
+
+![Add Contact Screen](screenshots/add-contact-screen.png)
+
+### 4. Contacts Screen
+Displays the list of contacts available in the application.
+
+![Contacts Screen](screenshots/contacts-screen.png)
+
+### 5. Settings Screen
+Provides access to the application's settings and available preferences.
+
+![Settings Screen](screenshots/settings-screen.png)
+
+### 6. Language Change Screen
+Allows users to change the application language, supporting English, Sinhala, and Tamil.
+
+![Language Change Screen](screenshots/language-change-screen.png)
 
 ## 👨‍💻 Developer
 
