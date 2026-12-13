@@ -74,7 +74,7 @@ Allows users to add new contacts to the application.
 ![Add Contact Screen](screenshots/3.Add-Contact-Screen.png)
 
 ### 4. Contacts Screen
-Displays the list of contacts available in the application.
+Displays the list of contacts available in the application & user can choose it from the saved mobile contact list.
 
 ![Contacts Screen](screenshots/4.Contacts-Screen.png)
 
