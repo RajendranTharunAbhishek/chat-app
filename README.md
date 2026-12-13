@@ -66,27 +66,27 @@ Displays the main chat interface, where users can view their conversations.
 ### 2. Individual Chat Screen
 Shows the individual conversation interface for communicating with a selected contact.
 
-![Individual Chat Screen](screenshots/individual-chat-screen.png)
+![Individual Chat Screen](screenshots/2.Individual-Chat-Screen.png)
 
 ### 3. Add Contact Screen
 Allows users to add new contacts to the application.
 
-![Add Contact Screen](screenshots/add-contact-screen.png)
+![Add Contact Screen](screenshots/3.Add-Contact-Screen.png)
 
 ### 4. Contacts Screen
 Displays the list of contacts available in the application.
 
-![Contacts Screen](screenshots/contacts-screen.png)
+![Contacts Screen](screenshots/4.Contacts-Screen.png)
 
 ### 5. Settings Screen
 Provides access to the application's settings and available preferences.
 
-![Settings Screen](screenshots/settings-screen.png)
+![Settings Screen](screenshots/5.Setting-Screen.png)
 
 ### 6. Language Change Screen
 Allows users to change the application language, supporting English, Sinhala, and Tamil.
 
-![Language Change Screen](screenshots/language-change-screen.png)
+![Language Change Screen](screenshots/6.Language-Change-Screen.png)
 
 ## 👨‍💻 Developer
 
